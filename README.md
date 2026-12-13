@@ -12,6 +12,33 @@
 
 WiFi Scan tests your speed, rates your signal and every channel nearby, finds every device on your WiFi, checks your router's security and tells you why your WiFi is slow. Heatmaps, scheduled tests, alerts and PDF reports included.
 
+### Speed and signal
+
+- **A proper speed test:** Download, upload, delay, jitter, packet loss and the delay while the line is busy, with a lag grade. Private Cloudflare servers by default; M-Lab if you want an open-data test.
+- **Your package, checked:** Enter what you pay for and every test shows the percentage you are getting.
+- **Live signal:** Signal, link speed, WiFi generation and live graphs, plus a Signal Finder that beeps faster as you walk towards the best spot.
+- **Mobile data too:** 4G and 5G signal readings, and a mobile speed test even while you are on WiFi.
+
+### Your network
+
+- **Channel ratings:** Every channel on 2.4, 5 and 6 GHz rated from crowded to excellent, with your own router left out, and the best channel to switch to.
+- **Devices on your WiFi:** Names and models from the router, Windows, Bonjour and UPnP, with your own labels, trusted devices and new-device alerts.
+- **Security check:** WiFi encryption, WPS, risky router services, UPnP, DNS hijacking, look-alike networks and more, scored out of 100 with fixes.
+- **Toolbox:** Ping, traceroute, DNS lookup and DNS speed test, port scanner for your own devices, Wake-on-LAN, whois, IP calculator and MTU test.
+
+### Find the dead spots
+
+- **Floor plan heatmaps:** Use a photo of your floor plan or a blank grid, tap where you stand, and watch the map fill in.
+- **Camera walk:** Walk around holding your phone and it maps the signal as you go, using the camera to track where you are.
+- **Saved places:** Save home, work and family's, and compare their speed, delay and heatmaps side by side.
+
+### Keeps watch
+
+- **Scheduled tests:** Every hour to once a day, WiFi only if you like, while the app is closed.
+- **Alerts:** A notification when your speed falls below your level, the delay climbs, the internet goes down or a new device joins.
+- **Reports and backup:** PDF reports and CSV spreadsheets for your provider, and a backup locked with your own password.
+- **Widgets and tile:** Your signal and last test on the home screen, and a one-tap speed test in Quick Settings.
+
 > **Please read before you download:** Some uses of WiFi Scan can break the law. [What the law says](https://torusapps.com/law/#wifiscan).
 
 ## Download the WiFi Scan APK
