@@ -35,7 +35,7 @@ WiFi Scan tests your speed, rates your signal and every channel nearby, finds ev
 ### Keeps watch
 
 - **Scheduled tests:** Every hour to once a day, WiFi only if you like, while the app is closed.
-- **Alerts:** A notification when your speed falls below your level, the delay climbs, the internet goes down or a new device joins.
+- **Alerts:** A notification when your speed falls below your level, the delay climbs, the internet goes down or a new device joins, and a log of how long each outage lasted.
 - **Reports and backup:** PDF reports and CSV spreadsheets for your provider, and a backup locked with your own password.
 - **Widgets and tile:** Your signal and last test on the home screen, and a one-tap speed test in Quick Settings.
 
